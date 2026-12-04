@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controle de caixa | Caixa Simples</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html">Caixa Simples</a>
+<nav aria-label="Menu principal">
+<a href="index.html">Início</a>
+<a href="calculadora.html">Calculadora</a>
+<a href="caixa.html" aria-current="page">Caixa</a>
+<a href="dicas.html">Dicas</a>
+<a href="sobre.html">Sobre</a>
+</nav></div></header>
+<main class="wrap">
+<h1>Controle de caixa</h1>
+<form id="formCaixa" class="card" novalidate>
+<label for="desc">Descrição</label><input id="desc" type="text" maxlength="60">
+<label for="valor">Valor (R$)</label><input id="valor" type="number" step="0.01" min="0" inputmode="decimal">
+<label for="tipo">Tipo</label><select id="tipo"><option value="entrada">Entrada</option><option value="saida">Saída</option></select>
+<p class="erro" id="erroCaixa" role="alert"></p>
+<button class="btn" type="submit">Adicionar lançamento</button>
+</form>
+<section class="card" aria-live="polite"><h2>Resumo</h2><div class="tot" id="totais"></div></section>
+<section class="card"><h2>Lançamentos</h2><ul class="lista" id="lista"></ul>
+<button class="btn sec" id="limpar" type="button">Apagar tudo</button></section>
+</main>
+<footer>Caixa Simples · Projeto Integrador Web Standard · ENIAC</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
